@@ -1,0 +1,8 @@
+streamlit
+jupyter
+transformers
+langchain
+torch
+tensorflow
+pandas
+matplotlib
